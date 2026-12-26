@@ -1,10 +1,7 @@
 # 스페인어·중국어 교재
 
-한국어 사용자를 위한 스페인어(스페인식)와 중국어(보통화) 교재 웹입니다.
+교재가 두 사이트로 나뉘었어요. 이 저장소에는 안내 페이지와 예전 학습 계획이 있어요.
 
-- 교재: https://knowgyu.github.io/language-textbook/
-- 학습 계획: https://knowgyu.github.io/language-textbook/plan/
-
-학습 기록은 사용하는 브라우저에만 저장됩니다.
-
-외부 라이브러리와 획순 자료의 라이선스는 `THIRD_PARTY_LICENSES.txt`와 `strokes/ARPHICPL.txt`에 있습니다.
+- [처음 스페인어](https://knowgyu.github.io/spanish-textbook/)
+- [처음 중국어](https://knowgyu.github.io/chinese-textbook/)
+- [예전 학습 계획](https://knowgyu.github.io/language-textbook/plan/)
